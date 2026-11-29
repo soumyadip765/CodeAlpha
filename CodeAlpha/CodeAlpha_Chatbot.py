@@ -51,10 +51,9 @@ def get_response(message):
             "I'm listening!"
         ])
 def main():
-    print("=" * 45)
-    print("       Welcome to PyBot!")
+    print("          Welcome to PyBot!")
     print("   Your Friendly Virtual Assistant")
-    print("=" * 45)
+    print("_" * 45)
     print("Bot: Hello! How can I help you today?")
     print("Bot: Type 'bye' whenever you want to exit.\n")
     while True:
